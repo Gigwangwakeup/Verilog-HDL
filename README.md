@@ -21,7 +21,7 @@ RTL 설계, SystemVerilog, UVM 검증, RISC-V CPU 기록은 [HDL](https://github
 |---|---|---|---|
 | 01 | [Microblaze_AXI_GPIO_led_button](basys3/AXI/01.Microblaze_AXI_GPIO_led_button) | 커스텀 GPIO IP 5개로 LED 16개 파도타기, 버튼으로 방향 전환 | AXI4-Lite 슬레이브, CR/ODR/IDR 레지스터, 구조체 포인터 |
 | 02 | [Microblaze_AXI_GPIO_UART](basys3/AXI/02.Microblaze_AXI_GPIO_UART) | 커스텀 UART IP로 Pmod JB에 송수신, 받은 글자를 USB 콘솔에 출력 | UART TX/RX FSM, SR/TDR/RDR/CR 레지스터, AXI UART Lite |
-| 03 | [Microblaze_AXI_SPI_FND](basys3/AXI/03.Microblaze_AXI_SPI_FND) | 커스텀 SPI 마스터 IP로 보낸 값을 SPI 슬레이브가 받아 FND에 10진수로 표시 | SPI Mode 0, SR/TDR/RDR/BRR 레지스터, Module Reference, 3단 동기화 |
+| 03 | [Microblaze_AXI_SPI_FND](basys3/AXI/03.Microblaze_AXI_SPI_FND) | 커스텀 SPI 마스터 IP로 보낸 값을 SPI 슬레이브가 받아 FND에 10진수로 표시 | SPI Mode 0, SR/TDR/RDR/BRR 레지스터, Module Reference, SCLK 직접 동작 슬레이브, 토글 CDC |
 
 ## 폴더 공통 구조
 
