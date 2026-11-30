@@ -6,6 +6,8 @@ Basys3 보드의 MicroBlaze가 C 코드로 AXI4-Lite SPI 마스터 IP(`spi_1.0`)
 
 동작 영상(v1): https://youtu.be/ngjX6M4hAqI
 
+프로젝트 정리 슬라이드(PDF): [SPI_FND_slides.pdf](SPI_FND_slides.pdf)
+
 [![동작 영상](https://img.youtube.com/vi/ngjX6M4hAqI/0.jpg)](https://youtu.be/ngjX6M4hAqI)
 
 ## 한눈에 보기
@@ -192,7 +194,8 @@ v1에서 세운 개선 방향입니다. v2에서 이대로 구현했고, 결과�
 | `03.bd` | Block Design 재생성 tcl (`spi_design_1.tcl`) |
 | `04.xsa/v1`, `04.xsa/v2` | 비트스트림을 포함한 하드웨어 플랫폼 |
 | `05.tb` | SPI 마스터, 슬레이브 연결 테스트벤치 |
-| `images` | 발표 슬라이드 PNG, v1/v2 SCLK 50MHz 보드 사진 |
+| `images` | 슬라이드 PNG, v1/v2 SCLK 50MHz 보드 사진 |
+| `SPI_FND_slides.pdf` | 프로젝트 정리 슬라이드 (v2 결과 포함 12장) |
 
 ## 재현 방법
 
