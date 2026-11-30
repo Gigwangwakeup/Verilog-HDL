@@ -21,6 +21,7 @@ RTL 설계, SystemVerilog, UVM 검증, RISC-V CPU 기록은 [HDL](https://github
 |---|---|---|---|
 | 01 | [Microblaze_AXI_GPIO_led_button](basys3/AXI/01.Microblaze_AXI_GPIO_led_button) | 커스텀 GPIO IP 5개로 LED 16개 파도타기, 버튼으로 방향 전환 | AXI4-Lite 슬레이브, CR/ODR/IDR 레지스터, 구조체 포인터 |
 | 02 | [Microblaze_AXI_GPIO_UART](basys3/AXI/02.Microblaze_AXI_GPIO_UART) | 커스텀 UART IP로 Pmod JB에 송수신, 받은 글자를 USB 콘솔에 출력 | UART TX/RX FSM, SR/TDR/RDR/CR 레지스터, AXI UART Lite |
+| 03 | [Microblaze_AXI_SPI_FND](basys3/AXI/03.Microblaze_AXI_SPI_FND) | 커스텀 SPI 마스터 IP로 보낸 값을 SPI 슬레이브가 받아 FND에 10진수로 표시 | SPI Mode 0, SR/TDR/RDR/BRR 레지스터, Module Reference, 3단 동기화 |
 
 ## 폴더 공통 구조
 
@@ -31,7 +32,8 @@ RTL 설계, SystemVerilog, UVM 검증, RISC-V CPU 기록은 [HDL](https://github
 ├── 01.RTL/     AXI4-Lite 커스텀 IP (hdl, component.xml, drivers)
 ├── 02.xdc/     Basys3 핀 제약
 ├── 03.bd/      Block Design 재생성 tcl
-└── 04.xsa/     비트스트림을 포함한 하드웨어 플랫폼
+├── 04.xsa/     비트스트림을 포함한 하드웨어 플랫폼
+└── 05.tb/      테스트벤치 (있는 프로젝트만)
 ```
 
 > Vivado, Vitis 생성물(`.runs`, `.cache`, workspace 등)은 올리지 않았습니다. 재현 방법은 각 프로젝트 README에 있습니다.
