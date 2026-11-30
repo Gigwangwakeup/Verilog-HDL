@@ -10,7 +10,7 @@ RTL 설계, SystemVerilog, UVM 검증, RISC-V CPU 기록은 [HDL](https://github
 |---|---|
 | 보드 | Digilent Basys3 (XC7A35T-1CPG236C) |
 | 툴 | Vivado 2020.2, Vitis 2020.2 |
-| 언어 | Verilog, C |
+| 언어 | Verilog, SystemVerilog(테스트벤치), C |
 | 프로세서 | MicroBlaze, 100MHz, LMB BRAM 128KB |
 
 ## 프로젝트 목록

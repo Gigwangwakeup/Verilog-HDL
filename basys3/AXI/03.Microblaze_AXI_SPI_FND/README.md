@@ -163,7 +163,7 @@ end
 
 - GitHub: https://github.com/Gigwangwakeup
 - LinkedIn: https://www.linkedin.com/in/%EA%B8%B0%EA%B4%91-%EC%9D%B4-538212345/
-- Email: gigwangwakeup@gmail.com
+- Email: lmop624@naver.com
 
 ---
 
