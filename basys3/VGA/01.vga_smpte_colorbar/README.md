@@ -1,4 +1,4 @@
-# 04. VGA SMPTE Colorbar
+# 01. VGA SMPTE Colorbar
 
 Basys3(Artix-7) FPGA에서 640×480@60Hz VGA 타이밍을 직접 구현하고, 방송용 화면조정 패턴인 **SMPTE 컬러바**를 출력하는 프로젝트입니다.
 
