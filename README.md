@@ -29,7 +29,7 @@ RTL 설계, SystemVerilog, UVM 검증, RISC-V CPU 기록은 [HDL](https://github
 
 | # | 프로젝트 | 내용 | 주요 기술 |
 |---|---|---|---|
-| 01 | [vga_smpte_colorbar](basys3/VGA/01.vga_smpte_colorbar) | 640×480@60Hz VGA 타이밍을 직접 구현하고 방송용 화면조정 패턴인 SMPTE 컬러바 출력 ([영상](https://youtu.be/q4n_iV7p6cg)) | VGA 동기 신호, Clocking Wizard(MMCM) 25.175MHz 픽셀 클럭, 4비트 R-2R DAC |
+| 01 | [vga_smpte_colorbar](basys3/VGA/01.vga_smpte_colorbar) | 640×480@60Hz VGA 타이밍을 직접 구현하고 방송용 화면조정 패턴인 SMPTE 컬러바 출력 ([영상](https://youtu.be/q4n_iV7p6cg)) | VGA 동기 신호, Clocking Wizard(MMCM) 25.175MHz 픽셀 클럭 |
 
 ## 폴더 공통 구조
 
